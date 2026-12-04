@@ -118,11 +118,11 @@
 # Rows E33 to E39 are single events behind essay 1. Rows E40 on are counts, written by scripts/essay1.ts.
 - id: E33
   date: 2026-11-14
-  observation: Measured before any code of inkproof. After an incremental save that redacted a term, both text engines returned clean text for the file and a search of its bytes found nothing, while the first revision still held the term.
+  observation: Measured before any code of inkproof. After an incremental save that redacted a term, both text engines returned clean text for the file and a search of its bytes found nothing, while the first revision still held the term. The specification then required earlier revisions to be reconstructed and examined.
   recorded: From the evidence section of the inkproof specification, entry E4.
 - id: E34
   date: 2026-11-20
-  observation: The inkproof review found that giving the input file as the report path replaced the input with the report, with exit code 0 and the test suite passing.
+  observation: The inkproof review found that giving the input file as the report path replaced the input with the report, with exit code 0 and the test suite passing. No test passed a report path equal to another path.
   recorded: From the inkproof review of session 1.7, finding F-02.
 - id: E35
   date: 2026-11-22
