@@ -115,3 +115,66 @@
   date: 2026-11-23
   observation: I recall no further incident in those two months that was plainly a model error.
   recorded: Recalled by the owner on 23 Nov 2026 and not recorded at the time.
+# Rows E33 to E39 are single events behind essay 1. Rows E40 on are counts, written by scripts/essay1.ts.
+- id: E33
+  date: 2026-11-14
+  observation: Measured before any code of inkproof. After an incremental save that redacted a term, both text engines returned clean text for the file and a search of its bytes found nothing, while the first revision still held the term. The specification then required earlier revisions to be reconstructed and examined.
+  recorded: From the evidence section of the inkproof specification, entry E4.
+- id: E34
+  date: 2026-11-20
+  observation: The inkproof review found that giving the input file as the report path replaced the input with the report, with exit code 0 and the test suite passing. No test passed a report path equal to another path.
+  recorded: From the inkproof review of session 1.7, finding F-02.
+- id: E35
+  date: 2026-11-22
+  observation: The direct-and-approve review emptied the function that writes the output, and both tests of that requirement still passed. After tests were added, the same probe was caught.
+  recorded: From the review of session 9.4, finding F-05, and the mutation report.
+- id: E36
+  date: 2026-12-04
+  observation: The prompts-on-trial review changed a saving in a sample CV from a percentage into millions of euros, and the check built to stop inflated numbers passed it.
+  recorded: From the review of session 7.4, finding F-04.
+- id: E37
+  date: 2026-11-14
+  observation: inkproof depends on PyMuPDF, which is offered under the GNU Affero General Public Licence. A plan review raised it before any code, and I licensed inkproof under that licence instead of the MIT licence of the other repositories.
+  recorded: From the private build plan, which is not public. The README of inkproof states the licence and the reason.
+- id: E38
+  date: 2026-12-04
+  observation: No paid model was run in prompts-on-trial. Whether a real model or a real judge behaves as its checks expect is not verified.
+  recorded: From the review of session 7.4 and the README of prompts-on-trial.
+- id: E39
+  date: 2026-12-04
+  observation: In each of the code reviews the reviewing model differed from the building model, as the review file states. In each repository the mutation run came after the review, and a later session fixed or logged the findings before release.
+  recorded: From the four review files, the mutation reports and the build logs. Two review files say that the build log was read before the first pass.
+# BEGIN essay 1 figures: written by scripts/essay1.ts, do not edit by hand
+- id: E40
+  date: 2026-12-04
+  observation: "The 4 specifications hold 289 requirements, 273 of them mandatory (MUST). A test names 269 of the 273 mandatory ones: inkproof 72 of 72, this site 55 of 55, direct-and-approve 68 of 69, prompts-on-trial 74 of 77."
+  recorded: "Counted by the essay figures script from the specification and the tests at the first release tag of each repository."
+- id: E41
+  date: 2026-12-04
+  observation: "The 4 code reviews, one per repository, made 44 findings, 24 of them must-fix: inkproof 4 of 8, this site 6 of 10, direct-and-approve 5 of 15, prompts-on-trial 9 of 11. In 4 of 4 reviews there were must-fix findings on a commit whose automatic checks had all passed (23 of 23 checks)."
+  recorded: "Counted by the essay figures script from the review files and the check records of the reviewed commits at the first release tag of each repository."
+- id: E42
+  date: 2026-12-04
+  observation: "The inkproof mutation test, run on its matching and verification files, killed 851 of 1104 mutants when first run, after the review, against a floor of 80 in 100. With tests added it killed 914 of 1104."
+  recorded: "Counted by the essay figures script from the mutation report at the first release tag of each repository."
+- id: E43
+  date: 2026-12-04
+  observation: "Mutation tests killed 475 of 716 mutants in this site and 1254 of 1942 in prompts-on-trial. In direct-and-approve the tool stopped on each of 3 attempts, so that repository has no score."
+  recorded: "Counted by the essay figures script from the mutation reports at the first release tag of each repository."
+- id: E44
+  date: 2026-12-04
+  observation: "prompts-on-trial ships 47 sample answers with a planted fault and 12 good ones. inkproof has 10 planted leak files and 1 correctly redacted control. Before the first review, the reviewer was set 10 planted defects and found 10."
+  recorded: "Counted by the essay figures script from the sample manifest, the specification and the first review at the first release tag of each repository."
+- id: E45
+  date: 2026-12-04
+  observation: "The build logs hold 36 sessions and 547 recorded minutes, and report 195 checks as not verified: inkproof 62 in 12 sessions, this site 57 in 13 sessions, direct-and-approve 39 in 5 sessions, prompts-on-trial 37 in 6 sessions."
+  recorded: "Counted by the essay figures script from the build logs at the first release tag of each repository."
+- id: E46
+  date: 2026-12-04
+  observation: "33 pull requests opened under my account, which the agent uses, were merged before the releases. 0 rows of the deviation logs record an edit to code by my hand."
+  recorded: "Counted by the essay figures script from the pull request records and the deviation logs at the first release tag of each repository."
+- id: E47
+  date: 2026-12-04
+  observation: "In 36 of 36 build log rows the effort setting is taken from the application's session record, not from the agent's own account."
+  recorded: "Counted by the essay figures script from the build logs at the first release tag of each repository."
+# END essay 1 figures
