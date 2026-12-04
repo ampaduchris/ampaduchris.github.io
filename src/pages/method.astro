@@ -21,7 +21,7 @@ const steps: [string, boolean][] = [
   ['The agent restates the task in five lines, including what it will not do.', false],
   ['The agent commits failing tests first, then the code that makes them pass.', false],
   ['The agent verifies in six tiers and lists what it did not verify.', false],
-  ['I read the evidence, not the code, and write down what I checked.', true],
+  ['I read the evidence, not the code.', true],
   ['I merge it myself. The agent never approves and never merges.', true],
 ];
 ---
@@ -66,7 +66,7 @@ const steps: [string, boolean][] = [
       <div class="panel">
         <p class="kicker">Mode one</p>
         <h3>In my own repositories</h3>
-        <p>For every pull request I check four things, write one comment naming them, and merge.</p>
+        <p>For every pull request I check four things, then merge.</p>
         <ul>
           <li>The output of the exit test.</li>
           <li>The table of six verification tiers, with a link or pasted output on every row.</li>
