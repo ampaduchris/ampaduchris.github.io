@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T13:56:15Z",
+  "generated_at": "2026-12-04T17:59:06Z",
   "cutoff": "2026-11-15",
   "owner": "ampaduchris",
   "queries": [
@@ -7,6 +7,11 @@
     "gh api repos/ampaduchris/inkproof/contents/docs/BUILD-LOG.md",
     "gh api repos/ampaduchris/inkproof/commits?since=2026-11-15T00:00:00Z&per_page=100",
     "gh api repos/ampaduchris/inkproof/pulls?state=all&per_page=100",
+    "gh api repos/ampaduchris/inkproof/pulls/19",
+    "gh api repos/ampaduchris/inkproof/issues/19/timeline?per_page=100",
+    "gh api repos/ampaduchris/inkproof/issues/19/comments?per_page=100",
+    "gh api repos/ampaduchris/inkproof/pulls/19/comments?per_page=100",
+    "gh api repos/ampaduchris/inkproof/pulls/19/reviews?per_page=100",
     "gh api repos/ampaduchris/inkproof/pulls/16",
     "gh api repos/ampaduchris/inkproof/issues/16/timeline?per_page=100",
     "gh api repos/ampaduchris/inkproof/issues/16/comments?per_page=100",
@@ -85,6 +90,11 @@
     "gh api repos/ampaduchris/direct-and-approve/contents/docs/BUILD-LOG.md",
     "gh api repos/ampaduchris/direct-and-approve/commits?since=2026-11-15T00:00:00Z&per_page=100",
     "gh api repos/ampaduchris/direct-and-approve/pulls?state=all&per_page=100",
+    "gh api repos/ampaduchris/direct-and-approve/pulls/13",
+    "gh api repos/ampaduchris/direct-and-approve/issues/13/timeline?per_page=100",
+    "gh api repos/ampaduchris/direct-and-approve/issues/13/comments?per_page=100",
+    "gh api repos/ampaduchris/direct-and-approve/pulls/13/comments?per_page=100",
+    "gh api repos/ampaduchris/direct-and-approve/pulls/13/reviews?per_page=100",
     "gh api repos/ampaduchris/direct-and-approve/pulls/11",
     "gh api repos/ampaduchris/direct-and-approve/issues/11/timeline?per_page=100",
     "gh api repos/ampaduchris/direct-and-approve/issues/11/comments?per_page=100",
@@ -110,10 +120,24 @@
     "gh api repos/ampaduchris/direct-and-approve/issues/1/comments?per_page=100",
     "gh api repos/ampaduchris/direct-and-approve/pulls/1/comments?per_page=100",
     "gh api repos/ampaduchris/direct-and-approve/pulls/1/reviews?per_page=100",
-    "gh api repos/ampaduchris/ampaduchris.github.io/commits/s/N.5",
-    "gh api repos/ampaduchris/ampaduchris.github.io/contents/docs/BUILD-LOG.md?ref=s/N.5",
+    "git show ef9ea3b10e89c4b54d247ed15807a044cd9e662e:docs/BUILD-LOG.md",
     "gh api repos/ampaduchris/ampaduchris.github.io/commits?since=2026-11-15T00:00:00Z&per_page=100",
     "gh api repos/ampaduchris/ampaduchris.github.io/pulls?state=all&per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/35",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/35/timeline?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/35/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/35/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/35/reviews?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/32",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/32/timeline?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/32/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/32/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/32/reviews?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/30",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/30/timeline?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/issues/30/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/30/comments?per_page=100",
+    "gh api repos/ampaduchris/ampaduchris.github.io/pulls/30/reviews?per_page=100",
     "gh api repos/ampaduchris/ampaduchris.github.io/pulls/29",
     "gh api repos/ampaduchris/ampaduchris.github.io/issues/29/timeline?per_page=100",
     "gh api repos/ampaduchris/ampaduchris.github.io/issues/29/comments?per_page=100",
@@ -219,7 +243,7 @@
   "repos": [
     {
       "repo": "ampaduchris/inkproof",
-      "build_log_commit": "1cef639809c2779c19e4783eaa0c53ba471ad290",
+      "build_log_commit": "dd5450cbd58d299c685d2867ac9fb3f7b593358f",
       "build_log": "# Build log\n\nAppend-only. Read first, written last. One row per session.\n\n| Date | Session | Model | Effort (source) | Minutes | Tiers passed | NOT VERIFIED | PR |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2026-11-19 | 1.1 | Sonnet 5.5 | medium (app session record) | 4 | V1-V6 PASS | 2 | https://github.com/ampaduchris/inkproof/pull/1 |\n| 2026-11-19 | 1.2 | Sonnet 5.5 (adopted draft: Fable 5.2 / high, 14 Nov 2026) | high (app session record) | 8 | V1-V6 PASS | 5 | https://github.com/ampaduchris/inkproof/pull/2 |\n| 2026-11-19 | 1.2a | Sonnet 5.5 | high (app session record) | ~8 (estimated from clock) | V1-V6 PASS | 5 | https://github.com/ampaduchris/inkproof/pull/3 |\n| 2026-11-19 | 1.2b | Sonnet 5.5 | high (app session record) | ~10 (estimated from clock) | V1-V6 PASS | 4 | https://github.com/ampaduchris/inkproof/pull/4 |\n| 2026-11-19 | 1.3 | Sonnet 5.5 | medium (app session record) | 9 (from the timer hook start 14:30:25) | V1-V6 PASS | 4 | https://github.com/ampaduchris/inkproof/pull/5 |\n| 2026-11-20 | 1.4 | Sonnet 5.5 | high (app session record) | 24 (from the timer hook start 16:46:23Z) | V1-V6 PASS | 9 | https://github.com/ampaduchris/inkproof/pull/6 |\n| 2026-11-20 | 1.5 | Sonnet 5.5 | high (app session record) | 14 (from the timer hook start 17:41:36Z) | V1-V6 PASS | 8 | https://github.com/ampaduchris/inkproof/pull/7 |\n| 2026-11-20 | 1.6 | Sonnet 5.5 | medium (app session record) | 10 (from the timer hook start 18:05:24Z) | V1-V6 PASS | 4 | https://github.com/ampaduchris/inkproof/pull/8 |\n| 2026-11-20 | 1.7 | Opus 5.5 | high (app session record) | 13 (from the timer hook start 18:17:03Z); fourth build session of the day, run on the owner's override of the two-a-day limit | V1-V6 PASS | 9 | https://github.com/ampaduchris/inkproof/pull/13 |\n| 2026-11-21 | 1.8 | Sonnet 5.5 | medium (app session record) | 7 (from the timer hook start 16:29:40Z) | V1-V6 PASS | 5 | https://github.com/ampaduchris/inkproof/pull/14 |\n| 2026-11-21 | 1.9 | Sonnet 5.5 | medium (app session record) | 25 (from the timer hook start 16:45:17Z) | V1-V6 PASS | 4 | https://github.com/ampaduchris/inkproof/pull/15 |\n| 2026-11-21 | 1.10 | Sonnet 5.5 | low (app session record) at start; raised to high by the owner mid-session for the review pass | 34 (from the timer hook start 17:18:17Z to 17:52Z) | V1-V6 PASS | 3 | https://github.com/ampaduchris/inkproof/pull/16 |\n\nCI Python versions chosen in session 1.1: 3.11, 3.12, 3.13. Python 3.14 not included; wheel availability for every dependency not checked. Runner: ubuntu-24.04.\n",
       "commits": [
         {
@@ -244,6 +268,14 @@
           "parents": 1,
           "coauthor_lines": [
             "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
+          "sha": "10e94888fa756dd9d39514f87262d88d6ea103ad",
+          "date": "2026-12-04T16:41:39Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
           ]
         },
         {
@@ -615,6 +647,12 @@
           "coauthor_lines": []
         },
         {
+          "sha": "dd5450cbd58d299c685d2867ac9fb3f7b593358f",
+          "date": "2026-12-04T16:45:40Z",
+          "parents": 2,
+          "coauthor_lines": []
+        },
+        {
           "sha": "e18033de15646693c06c9b37c48a6eb3cba973b2",
           "date": "2026-11-21T17:09:22Z",
           "parents": 1,
@@ -799,6 +837,42 @@
           "merged_by": "ampaduchris",
           "ready_at": "2026-11-21T17:24:10Z",
           "owner_comment_times": []
+        },
+        {
+          "number": 17,
+          "title": "Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the actions group",
+          "url": "https://github.com/ampaduchris/inkproof/pull/17",
+          "state": "open",
+          "author": "dependabot[bot]",
+          "created_at": "2026-12-01T13:20:08Z",
+          "merged_at": null,
+          "merged_by": null,
+          "ready_at": null,
+          "owner_comment_times": []
+        },
+        {
+          "number": 18,
+          "title": "Bump the python-dependencies group with 5 updates",
+          "url": "https://github.com/ampaduchris/inkproof/pull/18",
+          "state": "open",
+          "author": "dependabot[bot]",
+          "created_at": "2026-12-01T13:21:31Z",
+          "merged_at": null,
+          "merged_by": null,
+          "ready_at": null,
+          "owner_comment_times": []
+        },
+        {
+          "number": 19,
+          "title": "Correct the README: the merge is the approval",
+          "url": "https://github.com/ampaduchris/inkproof/pull/19",
+          "state": "merged",
+          "author": "ampaduchris",
+          "created_at": "2026-12-04T16:41:44Z",
+          "merged_at": "2026-12-04T16:45:41Z",
+          "merged_by": "ampaduchris",
+          "ready_at": "2026-12-04T16:42:53Z",
+          "owner_comment_times": []
         }
       ]
     },
@@ -909,7 +983,7 @@
     },
     {
       "repo": "ampaduchris/direct-and-approve",
-      "build_log_commit": "904ccf603a972f73c81128ec5f17ce49c04951b1",
+      "build_log_commit": "2df289a53a94785d77dff220010ad49df3889e4b",
       "build_log": "# Build log\n\nAppend-only. Read first, written last. One row per session.\n\n| Date | Session | Model | Effort (source) | Minutes | Tiers passed | NOT VERIFIED | PR |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2026-11-22 | 9.1 | Sonnet 5.5 (adopted draft: Fable 5.2 / medium, 15 Nov 2026) | high (app session record) | ~22 (from the timer hook start 15:59:00Z; includes this row) | V1-V6 PASS | 6 | https://github.com/ampaduchris/direct-and-approve/pull/1 |\n| 2026-11-22 | 9.2 | Sonnet 5.5 | high (app session record) | ~14 (timer hook start 16:27:01Z to about 16:41Z by the clock; includes this row) | V1-V6 PASS | 8 | https://github.com/ampaduchris/direct-and-approve/pull/3 |\n| 2026-11-22 | 9.3 | Sonnet 5.5 | medium (app session record) | ~30 (timer hook start 16:56:38Z to about 17:27Z by the clock; includes this row) | V1-V6 PASS | 7 | https://github.com/ampaduchris/direct-and-approve/pull/4 |\n| 2026-11-22 | 9.4 | Opus 5.5 | high (app session record) | ~24 (timer hook start 17:37:22Z to about 18:01Z by the clock; includes this row; fourth build session on 22 Nov, past the two-a-day limit at the owner's choice) | V1-V6 PASS | 10 | https://github.com/ampaduchris/direct-and-approve/pull/10 |\n| 2026-11-22 | 9.5 | Sonnet 5.5 | high (app session record; the session line asks for medium, owner typed `proceed anyway`) | ~35 (timer hook start 18:27:52Z to about 19:03Z by the clock; includes this row) | V1-V6 PASS | 8 | https://github.com/ampaduchris/direct-and-approve/pull/11 |\n\nCI versions chosen (standard, \"CI\"): Python 3.11, 3.12 and 3.13 on ubuntu-24.04. All three were green on the 9.1 head before this row was added (run 45043087859; the final head is linked in the pull request). Scripts and tests use the standard library and pytest only.\n",
       "commits": [
         {
@@ -965,6 +1039,12 @@
           ]
         },
         {
+          "sha": "2df289a53a94785d77dff220010ad49df3889e4b",
+          "date": "2026-12-04T17:08:15Z",
+          "parents": 2,
+          "coauthor_lines": []
+        },
+        {
           "sha": "33644b6c59dfb2c3791a19620dc6afccf54022fc",
           "date": "2026-11-22T18:52:00Z",
           "parents": 1,
@@ -1002,6 +1082,14 @@
           "parents": 1,
           "coauthor_lines": [
             "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
+          "sha": "71e1e6c1fbbef3891a3b71f15479dabb9eeb7526",
+          "date": "2026-12-04T17:03:34Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
           ]
         },
         {
@@ -1053,6 +1141,14 @@
           "date": "2026-11-22T16:49:21Z",
           "parents": 2,
           "coauthor_lines": []
+        },
+        {
+          "sha": "c3f333dd4b1676a2f5e7e2688a57c569956b3dbd",
+          "date": "2026-12-04T16:41:50Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+          ]
         },
         {
           "sha": "c6a80029e298507bd7629ea09ff41d3337bc1cfa",
@@ -1175,14 +1271,46 @@
           "merged_by": "ampaduchris",
           "ready_at": "2026-11-22T19:06:04Z",
           "owner_comment_times": []
+        },
+        {
+          "number": 12,
+          "title": "Bump the python-dependencies group with 2 updates",
+          "url": "https://github.com/ampaduchris/direct-and-approve/pull/12",
+          "state": "open",
+          "author": "dependabot[bot]",
+          "created_at": "2026-12-01T15:41:31Z",
+          "merged_at": null,
+          "merged_by": null,
+          "ready_at": null,
+          "owner_comment_times": []
+        },
+        {
+          "number": 13,
+          "title": "Method: no comment needed on pull requests",
+          "url": "https://github.com/ampaduchris/direct-and-approve/pull/13",
+          "state": "merged",
+          "author": "ampaduchris",
+          "created_at": "2026-12-04T16:41:55Z",
+          "merged_at": "2026-12-04T17:08:16Z",
+          "merged_by": "ampaduchris",
+          "ready_at": "2026-12-04T16:43:04Z",
+          "owner_comment_times": []
         }
       ]
     },
     {
       "repo": "ampaduchris/ampaduchris.github.io",
-      "build_log_commit": "f593cb94239fd73a29483eca318f51cbe688535e",
-      "build_log": "# Build log\n\nAppend-only. Read first, written last. One row per session.\n\n| Date | Session | Model | Effort (source) | Minutes | Tiers passed | NOT VERIFIED | PR |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2026-11-21 | 5.1 | Sonnet 5.5 (adopted draft: Fable 5.2 / high, 15 Nov 2026) | high (app session record; started at low, raised to high by the owner before work began) | 22 (from the timer hook start 18:11:35Z; includes the wait for the owner's answer on the Contact address) | V1-V6 PASS (CI green on Node 24 and 26) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/1 |\n| 2026-11-21 | 5.2 | Sonnet 5.5 | high (app session record; session line says medium, owner override of 21 Nov 2026) | 10 (from 18:49Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 6 | https://github.com/ampaduchris/ampaduchris.github.io/pull/3 |\n| 2026-11-21 | 5.3 | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 14 (from 19:09Z, the merge of 5.2; no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/4 |\n| 2026-11-21 | 5.3a | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 20 (from 19:27Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 6 | https://github.com/ampaduchris/ampaduchris.github.io/pull/5 |\n| 2026-11-21 | 5.3b | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 25 (from the timer hook start 20:03:43Z) | V1-V6 PASS (CI green incl. Firefox and WebKit) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/6 |\n| 2026-11-22 | 5.4 | Sonnet 5.5 | high (app session record) | 14 (from 12:15Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/7 |\n| 2026-11-22 | 5.4a | Sonnet 5.5 | high (app session record) | 4 (from the merge of 5.4 at 12:39Z; no timer hook output) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/8 |\n| 2026-11-22 | 5.2 (resume) | Sonnet 5.5 | medium (app session record) | 12 (from the timer hook start 12:56:20Z) | V1-V6 PASS (CI green incl. cross-browser) | 1 | https://github.com/ampaduchris/ampaduchris.github.io/pull/9 |\n| 2026-11-22 | 5.5 | Sonnet 5.5 | high (app session record) | 17 (from the timer hook start 13:19:06Z to the PR at 13:36Z) | V1-V6 PASS (CI green incl. cross-browser, run 45028891880) | 3 | https://github.com/ampaduchris/ampaduchris.github.io/pull/11 |\n| 2026-11-22 | 5.6 | Opus 5.5 | high (app session record) | 16 (from the timer hook start 14:04:45Z to the PR at 14:20Z) | V1-V6 PASS (review only; CI result linked in the PR) | 7 | https://github.com/ampaduchris/ampaduchris.github.io/pull/18 |\n| 2026-11-22 | 5.6a | Opus 5.5 | high (app session record; run in the 5.6 conversation at the owner's request, owner override of 22 Nov 2026) | 13 (from the owner's message at 14:41:56Z to the PR at 14:55Z) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/19 |\n| 2026-11-22 | 5.7 | Sonnet 5.5 | medium (app session record) | 10 (from the timer hook start 15:05:00Z to the PR at 15:15Z) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/20 |\n| 2026-11-22 | 5.8 | Sonnet 5.5 | medium (app session record) | 3 (from the timer hook start 15:30:22Z to the PR at about 15:33Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/21 |\n| 2026-11-22 | N.1 | Sonnet 5.5 | high (app session record) | 23 (from the timer hook start 19:34:32Z to the PR at 19:57Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 7 | https://github.com/ampaduchris/ampaduchris.github.io/pull/24 |\n| 2026-11-22 | N.2 | Sonnet 5.5 | high (app session record) | 21 (from the timer hook start 20:03:44Z to the PR body at about 20:25Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/25 |\n| 2026-11-22 | N.3 | Sonnet 5.5 | high (app session record) | 16 (from the timer hook start 20:46:42Z to the PR body at about 21:03Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/26 |\n| 2026-11-23 | N.4 | Opus 5.5 | high (app session record) | 6 (from the timer hook start 13:14:39Z to the PR at 13:20:45Z by the machine clock) | V1-V6 PASS (review only; CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/29 |\n| 2026-11-23 | N.5 | Sonnet 5.5 | high (app session record) | 4 (from the timer hook start 13:45:56Z to the PR at 13:49:30Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/30 |\n\nLighthouse, session 5.8 after-merge, run once on 22 Nov 2026 at 15:50Z against https://ampaduchris.github.io/ (Lighthouse 13.6.0, Home, desktop settings default, headless Chrome): performance 100, accessibility 100, best practices 100, SEO 100. One page, one run; not a gate (`STANDARD.md`).\n",
+      "build_log_commit": "ef9ea3b10e89c4b54d247ed15807a044cd9e662e",
+      "build_log": "# Build log\n\nAppend-only. Read first, written last. One row per session.\n\n| Date | Session | Model | Effort (source) | Minutes | Tiers passed | NOT VERIFIED | PR |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2026-11-21 | 5.1 | Sonnet 5.5 (adopted draft: Fable 5.2 / high, 15 Nov 2026) | high (app session record; started at low, raised to high by the owner before work began) | 22 (from the timer hook start 18:11:35Z; includes the wait for the owner's answer on the Contact address) | V1-V6 PASS (CI green on Node 24 and 26) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/1 |\n| 2026-11-21 | 5.2 | Sonnet 5.5 | high (app session record; session line says medium, owner override of 21 Nov 2026) | 10 (from 18:49Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 6 | https://github.com/ampaduchris/ampaduchris.github.io/pull/3 |\n| 2026-11-21 | 5.3 | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 14 (from 19:09Z, the merge of 5.2; no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/4 |\n| 2026-11-21 | 5.3a | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 20 (from 19:27Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 6 | https://github.com/ampaduchris/ampaduchris.github.io/pull/5 |\n| 2026-11-21 | 5.3b | Sonnet 5.5 | high (app session record; owner override of 21 Nov 2026) | 25 (from the timer hook start 20:03:43Z) | V1-V6 PASS (CI green incl. Firefox and WebKit) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/6 |\n| 2026-11-22 | 5.4 | Sonnet 5.5 | high (app session record) | 14 (from 12:15Z, no timer hook output; override lifts the 45-minute stop) | V1-V6 PASS (CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/7 |\n| 2026-11-22 | 5.4a | Sonnet 5.5 | high (app session record) | 4 (from the merge of 5.4 at 12:39Z; no timer hook output) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/8 |\n| 2026-11-22 | 5.2 (resume) | Sonnet 5.5 | medium (app session record) | 12 (from the timer hook start 12:56:20Z) | V1-V6 PASS (CI green incl. cross-browser) | 1 | https://github.com/ampaduchris/ampaduchris.github.io/pull/9 |\n| 2026-11-22 | 5.5 | Sonnet 5.5 | high (app session record) | 17 (from the timer hook start 13:19:06Z to the PR at 13:36Z) | V1-V6 PASS (CI green incl. cross-browser, run 45028891880) | 3 | https://github.com/ampaduchris/ampaduchris.github.io/pull/11 |\n| 2026-11-22 | 5.6 | Opus 5.5 | high (app session record) | 16 (from the timer hook start 14:04:45Z to the PR at 14:20Z) | V1-V6 PASS (review only; CI result linked in the PR) | 7 | https://github.com/ampaduchris/ampaduchris.github.io/pull/18 |\n| 2026-11-22 | 5.6a | Opus 5.5 | high (app session record; run in the 5.6 conversation at the owner's request, owner override of 22 Nov 2026) | 13 (from the owner's message at 14:41:56Z to the PR at 14:55Z) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/19 |\n| 2026-11-22 | 5.7 | Sonnet 5.5 | medium (app session record) | 10 (from the timer hook start 15:05:00Z to the PR at 15:15Z) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/20 |\n| 2026-11-22 | 5.8 | Sonnet 5.5 | medium (app session record) | 3 (from the timer hook start 15:30:22Z to the PR at about 15:33Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/21 |\n| 2026-11-22 | N.1 | Sonnet 5.5 | high (app session record) | 23 (from the timer hook start 19:34:32Z to the PR at 19:57Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 7 | https://github.com/ampaduchris/ampaduchris.github.io/pull/24 |\n| 2026-11-22 | N.2 | Sonnet 5.5 | high (app session record) | 21 (from the timer hook start 20:03:44Z to the PR body at about 20:25Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/25 |\n| 2026-11-22 | N.3 | Sonnet 5.5 | high (app session record) | 16 (from the timer hook start 20:46:42Z to the PR body at about 21:03Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/26 |\n| 2026-11-23 | N.4 | Opus 5.5 | high (app session record) | 6 (from the timer hook start 13:14:39Z to the PR at 13:20:45Z by the machine clock) | V1-V6 PASS (review only; CI result linked in the PR) | 5 | https://github.com/ampaduchris/ampaduchris.github.io/pull/29 |\n| 2026-11-23 | N.5 | Sonnet 5.5 | high (app session record) | 4 (from the timer hook start 13:45:56Z to the PR at 13:49:30Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/30 |\n| 2026-12-04 | E.1 | Sonnet 5.5 (adopted draft: Fable 5.2 / high, 15 Nov 2026) | high (app session record) | ~14 (from the timer hook start 17:51:32Z to about 18:06Z by the machine clock) | V1-V6 PASS (CI result linked in the PR) | 4 | https://github.com/ampaduchris/ampaduchris.github.io/pull/36 |\n\nLighthouse, session 5.8 after-merge, run once on 22 Nov 2026 at 15:50Z against https://ampaduchris.github.io/ (Lighthouse 13.6.0, Home, desktop settings default, headless Chrome): performance 100, accessibility 100, best practices 100, SEO 100. One page, one run; not a gate (`STANDARD.md`).\n",
       "commits": [
+        {
+          "sha": "0516c46f7e3e6f33de936a3400c6b11a8a615424",
+          "date": "2026-12-04T16:41:45Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+          ]
+        },
         {
           "sha": "0910b33b5c301171cdb822bd4949ce19458924ac",
           "date": "2026-11-22T12:42:42Z",
@@ -1236,6 +1364,12 @@
           "coauthor_lines": [
             "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
           ]
+        },
+        {
+          "sha": "14639d5c0ac2c987510ab7308a638147fbd7f20b",
+          "date": "2026-12-04T16:51:55Z",
+          "parents": 2,
+          "coauthor_lines": []
         },
         {
           "sha": "1464f12ac41cb4791c9847b4fc7b35f328e10574",
@@ -1462,6 +1596,14 @@
           ]
         },
         {
+          "sha": "4fba4b0e41b6fdcaf1f3d3f41620351076c14d3e",
+          "date": "2026-11-23T14:14:12Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
           "sha": "51696f58231c2fa1cd4dc3587950cd77697b523d",
           "date": "2026-11-21T20:29:02Z",
           "parents": 1,
@@ -1562,6 +1704,14 @@
           ]
         },
         {
+          "sha": "7144af3c72ee367425c075bb294862a70cb410a6",
+          "date": "2026-11-23T13:49:21Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
           "sha": "7913d45a27fbf2808c63e89530b51ef6125bed61",
           "date": "2026-11-22T20:53:14Z",
           "parents": 1,
@@ -1652,6 +1802,12 @@
           ]
         },
         {
+          "sha": "94d5c9fa732fea33d930f0d61d3873fea923ad2d",
+          "date": "2026-11-23T15:38:10Z",
+          "parents": 2,
+          "coauthor_lines": []
+        },
+        {
           "sha": "9567f24824bfe3b14fe5f8528aacb02076495673",
           "date": "2026-11-21T18:29:16Z",
           "parents": 1,
@@ -1690,6 +1846,14 @@
           ]
         },
         {
+          "sha": "a384092d342c795d612f08858586f058bfb88bdf",
+          "date": "2026-11-23T13:49:21Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
           "sha": "a5ead04afb6de9ac191eb656fbce6b649823e318",
           "date": "2026-11-22T13:11:48Z",
           "parents": 2,
@@ -1698,6 +1862,14 @@
         {
           "sha": "a844d6cb1cccb2ac8cab69107db947600c0d0a91",
           "date": "2026-11-22T15:50:54Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
+          "sha": "a94b3cf6f3b09080a15ca3f735841e900187b729",
+          "date": "2026-11-23T14:51:11Z",
           "parents": 1,
           "coauthor_lines": [
             "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
@@ -1748,6 +1920,14 @@
           ]
         },
         {
+          "sha": "c00cee3e8b1c9639233ebacb413f919e20ae78ac",
+          "date": "2026-11-23T15:59:17Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+          ]
+        },
+        {
           "sha": "c11dbb83a364e7dc4b077c812ac313de80ffe1d1",
           "date": "2026-11-21T19:20:19Z",
           "parents": 1,
@@ -1772,10 +1952,24 @@
           ]
         },
         {
+          "sha": "c66daa21438d6ab66a0749a08b39226a56a28f4b",
+          "date": "2026-11-23T17:09:01Z",
+          "parents": 2,
+          "coauthor_lines": []
+        },
+        {
           "sha": "c7ebee26387b0fd156f85e2d66d2a271119e2bd6",
           "date": "2026-11-22T14:34:00Z",
           "parents": 2,
           "coauthor_lines": []
+        },
+        {
+          "sha": "c9d497bdd19b55a90b760db3bb409d09bb41e1e9",
+          "date": "2026-11-23T16:27:11Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+          ]
         },
         {
           "sha": "d51abbc5f0def585915937456b3036dfcaf988a0",
@@ -1806,6 +2000,14 @@
           "date": "2026-11-23T13:43:13Z",
           "parents": 2,
           "coauthor_lines": []
+        },
+        {
+          "sha": "d76d397591225228419b29d800aca60cca0fef5b",
+          "date": "2026-11-23T13:57:38Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
         },
         {
           "sha": "d9e4242bc7a546d4ff26f14d298d6e6f1be8ba7f",
@@ -1856,6 +2058,14 @@
           "date": "2026-11-22T12:52:59Z",
           "parents": 2,
           "coauthor_lines": []
+        },
+        {
+          "sha": "f593cb94239fd73a29483eca318f51cbe688535e",
+          "date": "2026-11-23T13:53:04Z",
+          "parents": 1,
+          "coauthor_lines": [
+            "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+          ]
         },
         {
           "sha": "f5c5fb72dd022418ede496818e0d5b42cf966d60",
@@ -2135,11 +2345,73 @@
         },
         {
           "number": 30,
-          "title": "N.5: Close findings and essay 5",
+          "title": "N.5: close review N.4 findings and record the owner's answers",
           "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/30",
-          "state": "open",
+          "state": "merged",
           "author": "ampaduchris",
           "created_at": "2026-11-23T13:49:29Z",
+          "merged_at": "2026-11-23T15:38:10Z",
+          "merged_by": "ampaduchris",
+          "ready_at": "2026-11-23T15:23:37Z",
+          "owner_comment_times": [
+            "2026-11-23T15:38:01Z"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "N.5 essay: Agents fail in operations, not demos",
+          "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/31",
+          "state": "open",
+          "author": "ampaduchris",
+          "created_at": "2026-11-23T15:03:25Z",
+          "merged_at": null,
+          "merged_by": null,
+          "ready_at": null,
+          "owner_comment_times": []
+        },
+        {
+          "number": 32,
+          "title": "numbers: faster refresh and a local build-log option",
+          "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/32",
+          "state": "merged",
+          "author": "ampaduchris",
+          "created_at": "2026-11-23T16:27:40Z",
+          "merged_at": "2026-11-23T17:09:02Z",
+          "merged_by": "ampaduchris",
+          "ready_at": "2026-11-23T17:07:39Z",
+          "owner_comment_times": []
+        },
+        {
+          "number": 34,
+          "title": "Bump the npm-dependencies group with 2 updates",
+          "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/34",
+          "state": "open",
+          "author": "dependabot[bot]",
+          "created_at": "2026-12-01T08:37:36Z",
+          "merged_at": null,
+          "merged_by": null,
+          "ready_at": null,
+          "owner_comment_times": []
+        },
+        {
+          "number": 35,
+          "title": "Method page: the merge is the approval",
+          "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/35",
+          "state": "merged",
+          "author": "ampaduchris",
+          "created_at": "2026-12-04T16:41:50Z",
+          "merged_at": "2026-12-04T16:51:56Z",
+          "merged_by": "ampaduchris",
+          "ready_at": "2026-12-04T16:43:02Z",
+          "owner_comment_times": []
+        },
+        {
+          "number": 36,
+          "title": "E.1: Essay 1, directing a coding agent without writing code",
+          "url": "https://github.com/ampaduchris/ampaduchris.github.io/pull/36",
+          "state": "open",
+          "author": "ampaduchris",
+          "created_at": "2026-12-04T17:58:08Z",
           "merged_at": null,
           "merged_by": null,
           "ready_at": null,
