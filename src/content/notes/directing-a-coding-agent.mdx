@@ -2,58 +2,58 @@
 title: Directing a coding agent without writing code
 kind: essay
 date: 2026-12-04
-standfirst: Directing an agent moves the work from writing code to proving it. In my builds the tests were necessary and not enough, and the independent reviews carried much of the weight.
+standfirst: Directing an agent moves the work from writing code to proving it. In my builds the tests were necessary but not enough; independent reviews ended up carrying much of the weight.
 sessions: [E.1]
 ---
 
 ## What I expected to say, and what the numbers made me say
 
-My argument was going to be simple. Decide what would prove the work wrong before the code exists, accept nothing without that proof, and the tests will hold the line. The record supports less than that.
+My argument was going to be simple; decide what would prove the work wrong before the code exists, accept nothing without that proof, and the tests will hold the line. The record, as it turns out, supports less.
 
-I built <Fig row="E41">4</Fig> pieces of software this way and had each one reviewed. In <Fig row="E41">4 of 4</Fig> reviews there were findings that had to be fixed, on a version whose automatic checks had all passed.<Ref id="E41" /> The reviews made <Fig row="E41">44</Fig> findings, and <Fig row="E41">24</Fig> of them were of that must-fix kind.<Ref id="E41" /> I therefore defend a narrower claim.<Ref id="E41" /> Tests are necessary and not sufficient. A separate reviewer carried more of the weight than I expected.
+I built <Fig row="E41">4</Fig> pieces of software this way and had each one reviewed. In <Fig row="E41">4 of 4</Fig> reviews there were findings that had to be fixed, even though the version under review had passed all of its automatic checks.<Ref id="E41" /> Altogether the reviews made <Fig row="E41">44</Fig> findings, and <Fig row="E41">24</Fig> of them were of that must-fix kind.<Ref id="E41" /> I therefore have to defend a narrower claim: tests are necessary but not sufficient, and a separate reviewer carried more of the weight than I expected.<Ref id="E41" />
 
 ## The objection
 
-Here is what a sensible reader says. The agent writes the code, and the agent writes the tests. You do not read either. Every piece of evidence you receive was produced by the party you are judging, in a language you are not checking. A green test run tells you that the agent agrees with itself. What you call verification is theatre, and you cannot tell good theatre from bad. Reading the code is the one check that does not pass through the agent, and you have given it up.
+Here is what a sensible reader says: the agent writes the code, and the agent writes the tests. You do not read either. Every piece of evidence you receive was produced by the party you are judging, in a language you are not checking, so a green test run only tells you that the agent agrees with itself. What you call verification is theatre, and you cannot tell good theatre from bad. Reading the code is the one check that does not pass through the agent; you have given it up.
 
-I think this objection is right about the danger. I am the person it is aimed at: I directed these builds and did not write their code by hand. The record holds <Fig row="E46">0</Fig> edits to code by my hand in the logs where such an edit would have to be written down.<Ref id="E46" /> I have no way to show you what I did or did not read.
+I think this objection is right about the danger, and I am the person it is aimed at: I directed these builds and did not write their code by hand. Any edit I made to the code would have to be written down in the deviation logs, and they record <Fig row="E46">0</Fig> of them.<Ref id="E46" /> What I did or did not read, though, is something I have no way of showing you.
 
 ## Move the work to before the code
 
-What I can control is the question the work has to answer. The specification comes first. The <Fig row="E40">4</Fig> specifications hold <Fig row="E40">289</Fig> requirements, <Fig row="E40">273</Fig> of them mandatory, and a test names <Fig row="E40">269</Fig> of the mandatory ones.<Ref id="E40" /> The others are checked by reading a document or by hand, and the repositories say which.
+What I can control is the question the work has to answer, which is why the specification comes first. The <Fig row="E40">4</Fig> specifications hold <Fig row="E40">289</Fig> requirements; <Fig row="E40">273</Fig> are mandatory, and a test names <Fig row="E40">269</Fig> of those.<Ref id="E40" /> The rest are checked by reading a document or by hand, and the repositories say which.
 
-A good requirement can be observed from outside the code. One of the tools, inkproof, removes text from Portable Document Format (PDF) files. "The text is gone" can be checked by opening the output in a different program and searching.
+In my view, a good requirement is one you can observe from outside the code. Take inkproof, a tool that removes text from Portable Document Format (PDF) files: you can check "the text is gone" by opening the output in a different program and searching for it.
 
-Measuring first also changed what I asked for. The obvious check was to search the bytes of the file. Before any code existed, a measurement showed that after one kind of save the search found nothing, while an earlier version of the document inside the same file still held the removed text.<Ref id="E33" /> Because of that measurement, the specification requires the earlier versions to be opened and examined.<Ref id="E33" /> Had I specified only the obvious check, the tool could have reported success on a leaking file.
+Measuring first also changed what I asked for. The obvious check was to search the bytes of the file. However, a measurement taken before any code existed showed that after one kind of save the search found nothing, while an earlier version of the document, still inside the same file, held the removed text.<Ref id="E33" /> Because of that measurement, the specification requires the earlier versions to be opened and examined.<Ref id="E33" /> Had I only specified the obvious check, the tool could have reported success on a leaking file.
 
-Some decisions stay with the director. A library the tool depends on is offered under the GNU Affero General Public Licence. A review of the plan raised it before any code, and I chose to license the tool the same way instead of using the licence of my other repositories.<Ref id="E37" /> No test would have asked that question.
+Some decisions do stay with the director. A library the tool depends on is offered under the GNU Affero General Public Licence; a review of the plan raised this before any code was written, and I chose to license the tool the same way rather than use the licence of my other repositories.<Ref id="E37" /> I doubt any test would have asked that question.
 
 ## Test the tests
 
-The objection says a green run proves little. The answer is to damage things on purpose and see whether anything notices.
+The objection says that a green run proves little. However, I would argue there is an answer: damage things on purpose and see whether anything notices.
 
-One way is to plant faults in the input. One build ships <Fig row="E44">47</Fig> sample answers with a planted fault beside <Fig row="E44">12</Fig> good ones, and inkproof has <Fig row="E44">10</Fig> planted leak files and a clean control.<Ref id="E44" /> The control matters: a checker that fails everything would otherwise look perfect.
+One way to do this is to plant faults in the input. One build ships <Fig row="E44">47</Fig> sample answers with a planted fault beside <Fig row="E44">12</Fig> good ones, and inkproof has <Fig row="E44">10</Fig> planted leak files and a clean control.<Ref id="E44" /> The control matters; without it, a checker that fails everything would look perfect.
 
-The other way is mutation testing, which changes the code on purpose and counts the changes the tests catch. In inkproof the first run caught <Fig row="E42">851</Fig> of <Fig row="E42">1104</Fig>, short of a floor of <Fig row="E42">80 in 100</Fig> that the specification had set. With tests added it caught <Fig row="E42">914</Fig>.<Ref id="E42" /> Elsewhere it caught <Fig row="E43">475</Fig> of <Fig row="E43">716</Fig> in this site and <Fig row="E43">1254</Fig> of <Fig row="E43">1942</Fig> in the prompt project. In another repository the tool never ran to completion, and I claim no score there.<Ref id="E43" />
+The other way is mutation testing, which changes the code on purpose and counts how many of those changes the tests catch. In inkproof the first run caught <Fig row="E42">851</Fig> of <Fig row="E42">1104</Fig>, which was short of the floor of <Fig row="E42">80 in 100</Fig> set by the specification; with tests added, it caught <Fig row="E42">914</Fig>.<Ref id="E42" /> Elsewhere it caught <Fig row="E43">475</Fig> of <Fig row="E43">716</Fig> in this site and <Fig row="E43">1254</Fig> of <Fig row="E43">1942</Fig> in the prompt project. In another repository the tool never ran to completion, so I claim no score there.<Ref id="E43" />
 
-The planted checks also missed things. In one review the function that writes the output was emptied, and both tests of that requirement still passed. Tests were added and the same damage was then caught.<Ref id="E35" /> In another, a reviewer turned a percentage in a sample curriculum vitae into millions of euros. The check built to stop inflated numbers passed it.<Ref id="E36" />
+The planted checks missed things too. During one review, the function that writes the output was emptied and both tests of that requirement still passed, and only after tests were added was the same damage caught.<Ref id="E35" /> In another, a reviewer turned a percentage in a sample curriculum vitae into millions of euros, and the check built to stop inflated numbers let it through.<Ref id="E36" />
 
-The mutation numbers were a late signal because in every repository the run came after the review.<Ref id="E39" /> Each run measured a weakness that someone else had already gone looking for.
+As for the mutation numbers, they were a late signal because in every repository the run came after the review.<Ref id="E39" /> By then, each run was measuring a weakness that someone else had already gone looking for.
 
 ## Separate the builder from the judge
 
-Each review was done by a different model from the one that built the code, working from the specification.<Ref id="E39" /> This is not independence in the way a second firm is independent. It is enough to break the particular failure of an agent agreeing with itself.
+Each review was done by a different model from the one that built the code, working from the specification.<Ref id="E39" /> I would not call this independence in the way a second firm is independent. I do think it is enough to stop an agent simply agreeing with itself.
 
-The finding that persuaded me came from inkproof. If you gave the input file as the place to write the report, the tool replaced your document with the report, exited as though all was well, and the test suite passed.<Ref id="E34" /> The fault got through because no test gave the same file in both places.<Ref id="E34" /> I had not thought to ask for one.
+The finding that persuaded me came from inkproof. If you gave the input file as the place to write the report, the tool replaced your document with the report and exited as though all was well, and the test suite still passed.<Ref id="E34" /> The fault got through because no test gave the same file in both places.<Ref id="E34" /> I had not thought to ask for one.
 
-The other half of this is counting what nobody checked. Every session ends with a number of checks reported as not verified. Across <Fig row="E45">36</Fig> sessions the total is <Fig row="E45">195</Fig>.<Ref id="E45" /> That is not a comfortable number, and a zero would have worried me more. The same habit applies to small things. An agent's account of its own effort setting is not evidence, so the log takes it from the application's record, in <Fig row="E47">36 of 36</Fig> rows.<Ref id="E47" />
+The other half of this is counting what nobody checked. Every session ends with a number of checks reported as not verified, and across <Fig row="E45">36</Fig> sessions the total is <Fig row="E45">195</Fig>.<Ref id="E45" /> That is not a comfortable number, but a zero would have worried me more. The same habit applies to small things: an agent's account of its own effort setting is not evidence, so the log takes it from the application's record, as it did in <Fig row="E47">36 of 36</Fig> rows.<Ref id="E47" />
 
 ## Where it stops
 
-I cannot judge qualities that do not show in outputs: how easy the code is to change, how it behaves under a much larger load, or whether it holds a subtle security flaw. The reviews narrow that gap and do not close it. The project that tests prompts never ran a paid model, so whether a real model behaves as its checks expect is unverified.<Ref id="E38" />
+Some qualities do not show in outputs, and I cannot judge them: how easy the code is to change, how it behaves under a much larger load, or whether it holds a subtle security flaw. The reviews narrow that gap, but they do not close it. The project that tests prompts, for instance, never ran a paid model, so whether a real model behaves as its checks expect is unverified.<Ref id="E38" />
 
-I am also still dependent. When the mutation tool would not run in one repository, that release went out without a score.<Ref id="E43" /> I could not have repaired it by hand. My account and the agent's are the same account, so a record of a merge shows less than it appears to. The cost was <Fig row="E45">36</Fig> sessions and <Fig row="E45">547</Fig> recorded session minutes.<Ref id="E45" /> I did not record my own hours.
+I am also still dependent. When the mutation tool would not run in one repository, that release simply went out without a score.<Ref id="E43" /> I could not have repaired it by hand. My account and the agent's are one and the same, which means a record of a merge shows less than it appears to.<Ref id="E46" /> The cost was <Fig row="E45">36</Fig> sessions and <Fig row="E45">547</Fig> recorded session minutes.<Ref id="E45" /> I did not record my own hours.
 
-This is argued only for small tools whose correctness can be observed from outside. It claims that they can be trusted for their stated purpose, with the unchecked parts listed. It does not claim they equal what a senior engineer would build, or that no technical understanding is needed. You have to know what a test can and cannot show.
+To be clear, I am only arguing this for small tools whose correctness can be observed from outside. The claim is that they can be trusted for their stated purpose, with the unchecked parts listed; it is not that they equal what a senior engineer would build, or that no technical understanding is needed. You still have to know what a test can and cannot show.
 
-The work does not disappear when you stop writing code. It moves from the code to the proof.
+The work does not disappear when you stop writing code; it moves from the code to the proof.
