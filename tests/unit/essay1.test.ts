@@ -41,9 +41,11 @@ describe('essay 1 figures', () => {
   });
 
   test('[REQ-030] the parsers read a specification row, a test tag and a review head', () => {
-    expect(specRows('| REQ-001 | MUST | x |\n| REQ-002 | MUST NOT | y |\ntext')).toEqual(['REQ-001 MUST', 'REQ-002 MUST NOT']);
-    expect(taggedIds(['@pytest.mark.req("REQ-001", "REQ-002")\n# REQ-003'], 'python')).toEqual(['REQ-001', 'REQ-002']);
-    expect(taggedIds(["test('[REQ-004, REQ-005] a', f); // REQ-006"], 'typescript')).toEqual(['REQ-004', 'REQ-005']);
+    expect(specRows('| REQ-901 | MUST | x |\n| REQ-902 | MUST NOT | y |\ntext')).toEqual(['REQ-901 MUST', 'REQ-902 MUST NOT']);
+    expect(taggedIds(['@pytest.mark.req("REQ-901", "REQ-902")\n# REQ-903'], 'python')).toEqual(['REQ-901', 'REQ-902']);
+    // Built from parts, so that scripts/trace.py does not read this fixture as a test title.
+    const fixture = `${'test'}('[REQ-904, REQ-905] a', f); // REQ-906`;
+    expect(taggedIds([fixture], 'typescript')).toEqual(['REQ-904', 'REQ-905']);
     expect(reviewHead('# R\n- Findings: 2\n## What was run\nmore')).toBe('# R\n- Findings: 2');
     expect(computeFigures(input).reviewsWithMustFixOnGreen).toBeLessThanOrEqual(input.repos.length);
   });
@@ -51,5 +53,10 @@ describe('essay 1 figures', () => {
   test('[REQ-029] writing the rows twice gives the same file', () => {
     const block = renderRows(figureRows(input));
     expect(replaceBlock(replaceBlock(evidence, block), block)).toBe(evidence);
+    const other = renderRows([{ id: 'E999', date: '2026-12-04', observation: 'another row', recorded: 'a fixture' }]);
+    const swapped = replaceBlock(evidence, other);
+    expect(swapped).toContain('id: E999');
+    expect(swapped).not.toContain('id: E40\n');
+    expect(replaceBlock(swapped, block)).toBe(evidence);
   });
 });
