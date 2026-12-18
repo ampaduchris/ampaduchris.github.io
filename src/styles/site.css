@@ -110,7 +110,7 @@ time{color:var(--text-2);white-space:nowrap}
 .mark .i1{stop-color:var(--iris-1)}.mark .i2{stop-color:var(--iris-2)}.mark .i3{stop-color:var(--iris-3)}
 .mark .arc{fill:none;stroke:var(--iris);transition:stroke .25s}
 .mark .lpath{fill:none;stroke:none}
-.mark .rlab{font-family:var(--mono);letter-spacing:.14em;fill:var(--text-2)}
+.mark .rlab{font-family:var(--mono);letter-spacing:.14em;fill:var(--text-2);stroke:var(--surface);stroke-width:5;stroke-linejoin:round;paint-order:stroke;pointer-events:none}
 .mark .seg,.mark .up{transition:opacity .25s}
 .mark .open .arc{stroke-dasharray:6 4}
 .mark .nv{fill:var(--warn)}

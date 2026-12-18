@@ -136,8 +136,9 @@ export function renderMark(data: MarkData, { only = null, id = 'mark', still = f
   return `<svg class="mark${only ? ' mini' : ''}" viewBox="0 0 ${G.box} ${G.box}" role="img" aria-label="${aria}" tabindex="${only || still ? -1 : 0}"${only || still ? ' aria-hidden="true"' : ''}>` +
     `<defs><linearGradient id="${id}-iris" gradientUnits="userSpaceOnUse" x1="60" y1="60" x2="540" y2="540">` +
     `<stop offset="0" class="i1"/><stop offset=".5" class="i2"/><stop offset="1" class="i3"/></linearGradient></defs>` +
-    `<g class="dials">${only ? `<circle class="dial" cx="${c}" cy="${c}" r="${G.ringMax}"/>` : dial + ticks + labels}</g>` +
+    `<g class="dials">${only ? `<circle class="dial" cx="${c}" cy="${c}" r="${G.ringMax}"/>` : dial + ticks}</g>` +
     `<g style="--iris:url(#${id}-iris)">${rings}<g class="ring orbit" style="--dur:900s;--dir:normal">${nodes}</g></g>` +
+    (labels && `<g class="labels">${labels}</g>`) + // above the arcs and dots, which drift past them
     `<circle class="halo" cx="${c}" cy="${c}" r="${G.halo}"/><circle class="eye" cx="${c}" cy="${c}" r="${G.eye}"/></svg>`;
 }
 
