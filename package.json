@@ -21,7 +21,8 @@
     "numbers": "tsx scripts/numbers.ts",
     "screenshots": "tsx scripts/screenshots.ts",
     "mutate": "stryker run",
-    "claims": "tsx scripts/check-claims.ts"
+    "claims": "tsx scripts/check-claims.ts",
+    "essay1": "tsx scripts/essay1.ts"
   },
   "dependencies": {
     "@astrojs/mdx": "8.1.6",
