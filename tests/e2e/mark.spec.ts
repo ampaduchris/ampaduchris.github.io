@@ -30,7 +30,8 @@ test('[REQ-056] the table has one row per arc and each row matches the data', as
     const rec = lookup(cells[0]!, cells[1]!);
     expect(rec, `${cells[0]} ${cells[1]}`).toBeTruthy();
     expect(cells[3]).toBe(String(rec.minutes ?? 1));
-    expect(cells[4]).toContain(rec.merged_by_owner ? 'merged by me' : 'not merged by me');
+    if (rec.pr_number === null) expect(cells[4]).toBe('none'); // a session may have no pull request
+    else expect(cells[4]).toContain(rec.merged_by_owner ? 'merged by me' : 'not merged by me');
     expect(segs[i].session).toBe(cells[1]);
   });
   void rows;

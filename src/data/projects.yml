@@ -8,7 +8,7 @@
     tests: 448
     release: v1.0.0
     released_on: 2026-11-21
-    demo_url: https://github.com/ampaduchris/inkproof/blob/main/docs/demo.cast
+    demo_url: https://github.com/ampaduchris/inkproof#demo
     repo_url: https://github.com/ampaduchris/inkproof
     example_pr_url: https://github.com/ampaduchris/inkproof/pull/6
   headline:
@@ -68,3 +68,81 @@
     - { name: Sonnet 5.5 / high, sessions: 3 }
     - { name: Sonnet 5.5 / medium, sessions: 1 }
     - { name: Opus 5.5 / high, sessions: 1 }
+- slug: case-academy
+  repo: ampaduchris/case-academy
+  order: 4
+  portfolio:
+    name: case-academy
+    pitch: Interviewer-led case interview practice with inspectable rubric scoring, maths sprints and a sprint planner.
+    stack: [typescript, vite, preact, vitest]
+    tests: 1188
+    release: v1.0.0
+    released_on: 2026-12-18
+    demo_url: https://ampaduchris.github.io/case-academy/
+    repo_url: https://github.com/ampaduchris/case-academy
+    example_pr_url: https://github.com/ampaduchris/case-academy/pull/21
+  headline:
+    value: "1188"
+    label: tests, run in CI with no API key
+    n: null
+    kind: tests
+    source_url: https://github.com/ampaduchris/case-academy/blob/main/README.md
+  sessions: 25
+  models:
+    - { name: Sonnet 5.5 / medium, sessions: 14 }
+    - { name: Opus 5.5 / high, sessions: 4 }
+    - { name: Sonnet 5.5 / high, sessions: 2 }
+    - { name: Sonnet 5.5 / effort not recorded, sessions: 2 }
+    - { name: Opus 5.5 / medium, sessions: 1 }
+    - { name: Opus 5.5 then Sonnet 5.5 / xhigh, sessions: 1 }
+    - { name: Sonnet 5.5 / low, sessions: 1 }
+- slug: pasteproof
+  repo: ampaduchris/pasteproof
+  order: 5
+  portfolio:
+    name: pasteproof
+    pitch: Consulting-grade PowerPoint decks where every shape survives copy-paste into a blank file.
+    stack: [python, uv, python-pptx, pydantic, typer, pytest, hypothesis, syrupy, mutmut]
+    tests: 1170
+    release: v1.0.0
+    released_on: 2026-12-17
+    demo_url: https://ampaduchris.github.io/pasteproof/
+    repo_url: https://github.com/ampaduchris/pasteproof
+    example_pr_url: https://github.com/ampaduchris/pasteproof/pull/4
+  headline:
+    value: "1170"
+    label: tests, 100 need LibreOffice to run
+    n: null
+    kind: tests
+    source_url: https://github.com/ampaduchris/pasteproof/blob/main/README.md#verify-it-yourself
+  sessions: 11
+  models:
+    - { name: Sonnet 5.5 / medium, sessions: 5 }
+    - { name: Sonnet 5.5 / high, sessions: 3 }
+    - { name: Opus 5.5 / high, sessions: 2 }
+    - { name: Sonnet 5.5 / low, sessions: 1 }
+- slug: prompts-on-trial
+  repo: ampaduchris/prompts-on-trial
+  order: 6
+  portfolio:
+    name: prompts-on-trial
+    pitch: "Prompts treated as code: each ships with eval cases and checks proved able to fail."
+    stack: [markdown, python, uv, pytest, inspect-ai]
+    tests: 277
+    release: v1.0.0
+    released_on: 2026-12-04
+    demo_url: https://github.com/ampaduchris/prompts-on-trial#demo
+    repo_url: https://github.com/ampaduchris/prompts-on-trial
+    example_pr_url: https://github.com/ampaduchris/prompts-on-trial/pull/15
+  headline:
+    value: "277"
+    label: tests, run in CI with no model call
+    n: null
+    kind: tests
+    source_url: https://github.com/ampaduchris/prompts-on-trial/blob/main/README.md#verify-it-yourself
+  sessions: 6
+  models:
+    - { name: Sonnet 5.5 / medium, sessions: 2 }
+    - { name: Sonnet 5.5 / high, sessions: 2 }
+    - { name: Opus 5.5 / high, sessions: 1 }
+    - { name: Sonnet 5.5 / low, sessions: 1 }
