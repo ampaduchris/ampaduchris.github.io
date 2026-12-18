@@ -134,3 +134,17 @@ describe('ring labels (review 5.6, F-03 and F-09)', () => {
     expect(svg).not.toContain('0 SESSIONS');
   });
 });
+
+describe('[REQ-054] ring labels', () => {
+  test('are drawn after every arc and dot, so nothing crosses the text', () => {
+    const svg = renderMark({
+      projects: Array.from({ length: 7 }, (_, i) => ({
+        slug: `p${i}`, name: `p${i}`,
+        sessions: [{ id: '1', model: 'M', effort: 'high', minutes: 10, state: 'merged' as const, pr: 1, url: null, hours: 0, nv: 5 }],
+      })),
+      upstream: [],
+    });
+    expect(svg.match(/class="rlab"/g)).toHaveLength(7);
+    expect(svg.indexOf('class="rlab"')).toBeGreaterThan(Math.max(svg.lastIndexOf('class="arc"'), svg.lastIndexOf('class="nv"')));
+  });
+});
